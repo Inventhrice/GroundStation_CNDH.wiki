@@ -3,6 +3,8 @@
 
 [Github Repo](https://github.com/Inventhrice/GroundStation_CNDH)
 
+[Link to the Ubuntu Image](https://stuconestogacon.sharepoint.com/:u:/s/CC_QUADCORECOMETS/EWFtGO8ro4VKudNBslo2olEBQCaCKKGQKSWIQYc1XMofFQ?e=dFi79P)
+
 ## Go Resources
 [Handling REST requests in Go](https://go.dev/doc/tutorial/web-service-gin)
 
